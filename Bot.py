@@ -72,7 +72,7 @@ async def iptal(update: Update, context: ContextTypes.DEFAULT_TYPE):
     return ConversationHandler.END
 
 if __name__ == '__main__':
-    TOKEN = '8809654394:AAHOZ6567Hh0JRtfSA0qr-EgXRHDClmZz1A' # Kendi bot token'ını yapıştır
+    TOKEN' AAGR_OvA1183hPZTPDSC3m GWwYS2IgU5tC4# Kendi bot token'ını yapıştır
     
     application = ApplicationBuilder().token(TOKEN).build()
 
